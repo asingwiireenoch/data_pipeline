@@ -1,0 +1,23 @@
+# Blueprint for Render.com — adjust env groups / secrets in the dashboard.
+services:
+  - type: web
+    name: pipeline-api
+    runtime: docker
+    dockerfilePath: ./backend/Dockerfile
+    dockerContext: ./backend
+    healthCheckPath: /api/health/system
+    envVars:
+      - key: PYTHONUNBUFFERED
+        value: "1"
+      - key: PORT
+        value: "8000"
+      # Set in dashboard: SECRET_KEY, DATABASE_URL, AWS_*, GCP_*, CORS_ORIGINS, SPARK_BACKEND, EMR_*
+
+  - type: web
+    name: pipeline-ui
+    runtime: docker
+    dockerfilePath: ./frontend/Dockerfile
+    dockerContext: ./frontend
+    envVars:
+      - key: VITE_API_URL
+        value: "" # Same origin if using a single service + path; else set public API URL

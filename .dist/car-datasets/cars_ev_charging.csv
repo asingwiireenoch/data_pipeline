@@ -1,0 +1,801 @@
+session_id,brand,city,charger_type,energy_kwh,cost_usd
+EV00001,BMW,Austin,AC,12.16,37.77
+EV00002,Nissan,Denver,AC,42.75,14.8
+EV00003,Nissan,Austin,DC Fast,27.82,8.98
+EV00004,BMW,Dallas,AC,30.49,7.39
+EV00005,Kia,Phoenix,AC,61.31,20.74
+EV00006,Nissan,Phoenix,AC,64.09,23.85
+EV00007,Hyundai,Dallas,AC,26.35,8.12
+EV00008,Tesla,Seattle,AC,82.33,20.62
+EV00009,BMW,Dallas,AC,77.15,18.66
+EV00010,BMW,Seattle,AC,25.74,20.61
+EV00011,Tesla,Denver,DC Fast,59.51,15.43
+EV00012,Kia,Seattle,DC Fast,83.44,32.74
+EV00013,Hyundai,Seattle,AC,22.54,2.52
+EV00014,Kia,Dallas,DC Fast,45.76,41.11
+EV00015,Tesla,Boston,AC,28.18,23.38
+EV00016,Kia,Seattle,AC,15.75,3.08
+EV00017,BMW,Dallas,DC Fast,36.85,36.93
+EV00018,BMW,Denver,DC Fast,27.06,14.23
+EV00019,BMW,Boston,AC,78.98,8.05
+EV00020,BMW,Austin,AC,54.92,41.27
+EV00021,Hyundai,Dallas,DC Fast,82.04,5.68
+EV00022,BMW,Denver,DC Fast,32.12,22.65
+EV00023,Hyundai,Denver,AC,11.5,10.65
+EV00024,BMW,Phoenix,DC Fast,79.33,34.77
+EV00025,BMW,Seattle,DC Fast,43.88,32.99
+EV00026,Nissan,Austin,DC Fast,41.52,42.08
+EV00027,BMW,Austin,AC,55.93,32.11
+EV00028,Hyundai,Seattle,AC,84.46,5.08
+EV00029,Hyundai,Phoenix,DC Fast,47.6,25.13
+EV00030,BMW,Austin,AC,43.02,24.14
+EV00031,BMW,Boston,DC Fast,56.58,11.29
+EV00032,Tesla,Dallas,AC,55.37,2.88
+EV00033,BMW,Boston,DC Fast,32.27,11.86
+EV00034,Kia,Denver,AC,21.69,4.44
+EV00035,Hyundai,Seattle,AC,59.17,42.54
+EV00036,Kia,Dallas,DC Fast,77.87,4.69
+EV00037,Hyundai,Dallas,AC,8.11,17.27
+EV00038,BMW,Seattle,DC Fast,14.66,32.48
+EV00039,BMW,Seattle,AC,40.67,28.49
+EV00040,Kia,Austin,AC,73.91,11.82
+EV00041,Kia,Dallas,DC Fast,85.73,25.34
+EV00042,BMW,Austin,DC Fast,83.65,13.44
+EV00043,BMW,Denver,AC,73.35,11.88
+EV00044,Kia,Dallas,DC Fast,20.45,12.35
+EV00045,Nissan,Seattle,AC,80.17,6.48
+EV00046,Hyundai,Boston,AC,73.25,9.98
+EV00047,BMW,Boston,AC,59.81,3.39
+EV00048,Hyundai,Dallas,DC Fast,62.99,10.48
+EV00049,Hyundai,Austin,DC Fast,27.62,41.14
+EV00050,Nissan,Austin,AC,66.14,36.84
+EV00051,BMW,Austin,DC Fast,38.72,7.18
+EV00052,Tesla,Phoenix,AC,18.57,35.23
+EV00053,Kia,Dallas,AC,71.39,2.9
+EV00054,Tesla,Denver,DC Fast,76.22,6.11
+EV00055,Hyundai,Boston,DC Fast,73.24,15.56
+EV00056,Nissan,Dallas,AC,12.47,31.91
+EV00057,BMW,Austin,AC,73.99,6.87
+EV00058,Kia,Austin,DC Fast,19.35,41.27
+EV00059,Tesla,Dallas,DC Fast,38.83,17.52
+EV00060,Kia,Dallas,DC Fast,62.94,32.88
+EV00061,Tesla,Boston,AC,87.26,12.04
+EV00062,Kia,Seattle,AC,57.26,7.53
+EV00063,Tesla,Austin,AC,22.25,25.05
+EV00064,BMW,Dallas,DC Fast,20.02,30.86
+EV00065,Kia,Denver,DC Fast,35.87,6.92
+EV00066,Nissan,Phoenix,DC Fast,82.63,36.96
+EV00067,Tesla,Austin,AC,70.22,8.73
+EV00068,Hyundai,Boston,DC Fast,65.71,35.89
+EV00069,Nissan,Austin,AC,54.23,43.28
+EV00070,Kia,Dallas,AC,33.84,7.92
+EV00071,Nissan,Seattle,DC Fast,47.54,22.95
+EV00072,Nissan,Denver,DC Fast,19.06,42.62
+EV00073,Hyundai,Boston,DC Fast,51.95,25.4
+EV00074,Nissan,Denver,AC,38.77,27.19
+EV00075,Nissan,Denver,AC,64.25,12.5
+EV00076,Tesla,Dallas,AC,36.99,22.64
+EV00077,Hyundai,Austin,AC,80.91,17.84
+EV00078,Hyundai,Seattle,DC Fast,19.53,38.77
+EV00079,Nissan,Dallas,AC,74.23,4.87
+EV00080,Hyundai,Austin,AC,38.2,3.62
+EV00081,Nissan,Seattle,AC,64.11,30.67
+EV00082,Tesla,Boston,AC,10.41,18.02
+EV00083,Tesla,Dallas,AC,9.0,37.82
+EV00084,Nissan,Dallas,AC,45.58,8.45
+EV00085,BMW,Phoenix,DC Fast,45.61,33.21
+EV00086,Nissan,Phoenix,AC,30.94,9.13
+EV00087,Tesla,Denver,AC,48.26,2.96
+EV00088,Nissan,Phoenix,DC Fast,52.33,37.75
+EV00089,BMW,Denver,DC Fast,64.75,20.51
+EV00090,Hyundai,Seattle,AC,49.72,44.06
+EV00091,Hyundai,Phoenix,AC,40.03,4.88
+EV00092,Nissan,Dallas,AC,73.32,22.41
+EV00093,Kia,Phoenix,DC Fast,74.18,9.51
+EV00094,Kia,Phoenix,DC Fast,23.58,7.11
+EV00095,Tesla,Seattle,DC Fast,10.24,14.49
+EV00096,BMW,Austin,AC,24.95,2.97
+EV00097,Kia,Dallas,AC,59.07,3.88
+EV00098,Kia,Austin,AC,53.1,36.08
+EV00099,Tesla,Austin,DC Fast,15.46,15.62
+EV00100,Kia,Seattle,DC Fast,48.02,15.87
+EV00101,Nissan,Phoenix,DC Fast,85.91,32.36
+EV00102,Tesla,Seattle,DC Fast,79.72,23.9
+EV00103,BMW,Dallas,AC,54.97,18.74
+EV00104,BMW,Austin,DC Fast,20.9,31.5
+EV00105,Tesla,Phoenix,AC,84.23,12.34
+EV00106,Hyundai,Phoenix,AC,69.51,9.34
+EV00107,BMW,Denver,DC Fast,43.8,8.08
+EV00108,Kia,Seattle,DC Fast,11.2,32.79
+EV00109,Nissan,Dallas,AC,87.76,28.29
+EV00110,Hyundai,Denver,DC Fast,15.79,3.14
+EV00111,Kia,Denver,AC,47.91,21.83
+EV00112,Hyundai,Seattle,AC,13.45,27.0
+EV00113,Kia,Austin,AC,22.33,35.31
+EV00114,Kia,Boston,DC Fast,69.05,21.29
+EV00115,Hyundai,Austin,DC Fast,11.17,39.01
+EV00116,Nissan,Boston,AC,43.27,24.28
+EV00117,BMW,Seattle,DC Fast,14.68,20.06
+EV00118,Nissan,Seattle,AC,57.65,29.86
+EV00119,Hyundai,Phoenix,AC,20.36,6.98
+EV00120,Nissan,Dallas,DC Fast,76.31,11.98
+EV00121,Nissan,Phoenix,AC,35.92,22.41
+EV00122,BMW,Boston,AC,14.87,33.6
+EV00123,Nissan,Boston,AC,40.12,5.24
+EV00124,Kia,Denver,DC Fast,25.01,34.0
+EV00125,Tesla,Seattle,DC Fast,11.06,9.12
+EV00126,Nissan,Dallas,AC,33.61,3.83
+EV00127,BMW,Boston,AC,82.92,17.86
+EV00128,Nissan,Boston,AC,12.33,39.39
+EV00129,Nissan,Seattle,DC Fast,58.85,6.05
+EV00130,Tesla,Seattle,DC Fast,14.54,39.64
+EV00131,Nissan,Boston,AC,61.57,13.53
+EV00132,Tesla,Austin,DC Fast,35.36,34.51
+EV00133,Hyundai,Dallas,DC Fast,83.36,22.97
+EV00134,BMW,Phoenix,AC,85.25,21.06
+EV00135,BMW,Boston,AC,52.87,40.49
+EV00136,Hyundai,Austin,AC,33.9,44.42
+EV00137,Kia,Austin,AC,79.72,42.19
+EV00138,Nissan,Seattle,AC,71.36,31.14
+EV00139,Kia,Denver,AC,87.06,42.59
+EV00140,Hyundai,Phoenix,DC Fast,59.11,27.08
+EV00141,Tesla,Dallas,AC,41.61,25.71
+EV00142,Hyundai,Denver,DC Fast,25.29,11.41
+EV00143,Hyundai,Phoenix,AC,37.62,17.96
+EV00144,Kia,Seattle,AC,63.95,30.08
+EV00145,Nissan,Boston,DC Fast,36.14,37.7
+EV00146,Nissan,Denver,DC Fast,17.07,9.97
+EV00147,Nissan,Seattle,AC,52.22,9.41
+EV00148,Nissan,Boston,DC Fast,75.61,31.76
+EV00149,Nissan,Phoenix,DC Fast,64.17,42.36
+EV00150,Tesla,Austin,AC,15.17,3.2
+EV00151,Nissan,Austin,DC Fast,68.0,29.01
+EV00152,BMW,Austin,DC Fast,48.27,36.75
+EV00153,Kia,Boston,AC,25.83,21.82
+EV00154,Nissan,Austin,AC,76.51,42.9
+EV00155,Kia,Boston,DC Fast,80.64,29.91
+EV00156,Nissan,Austin,DC Fast,70.58,24.07
+EV00157,Kia,Phoenix,DC Fast,32.59,40.86
+EV00158,Nissan,Phoenix,AC,8.33,41.14
+EV00159,Tesla,Austin,AC,20.27,18.41
+EV00160,BMW,Phoenix,DC Fast,34.81,43.26
+EV00161,Nissan,Dallas,DC Fast,23.41,29.89
+EV00162,Tesla,Denver,DC Fast,18.31,29.54
+EV00163,Hyundai,Boston,DC Fast,49.38,21.09
+EV00164,Tesla,Phoenix,AC,48.34,29.34
+EV00165,Nissan,Phoenix,DC Fast,74.99,9.26
+EV00166,Kia,Dallas,AC,15.46,21.09
+EV00167,BMW,Dallas,AC,57.45,25.61
+EV00168,Tesla,Denver,DC Fast,10.02,33.7
+EV00169,Nissan,Phoenix,DC Fast,22.92,30.23
+EV00170,Hyundai,Seattle,AC,50.83,12.92
+EV00171,Nissan,Seattle,AC,30.0,42.24
+EV00172,Tesla,Phoenix,AC,16.87,41.91
+EV00173,Tesla,Austin,AC,30.6,40.52
+EV00174,Tesla,Austin,DC Fast,75.57,41.29
+EV00175,Hyundai,Boston,AC,47.28,3.43
+EV00176,Tesla,Boston,AC,24.82,20.35
+EV00177,Kia,Phoenix,DC Fast,72.68,10.14
+EV00178,Tesla,Dallas,AC,17.38,17.07
+EV00179,Kia,Boston,AC,20.67,34.02
+EV00180,Tesla,Dallas,AC,50.88,24.51
+EV00181,Hyundai,Dallas,DC Fast,17.18,11.72
+EV00182,Kia,Dallas,AC,14.68,31.89
+EV00183,Hyundai,Seattle,DC Fast,46.53,43.01
+EV00184,Kia,Phoenix,DC Fast,45.36,36.88
+EV00185,Nissan,Denver,DC Fast,81.79,13.13
+EV00186,Hyundai,Phoenix,DC Fast,84.95,6.87
+EV00187,BMW,Seattle,AC,71.53,43.03
+EV00188,Nissan,Boston,DC Fast,41.9,34.25
+EV00189,Kia,Denver,AC,56.58,20.75
+EV00190,BMW,Seattle,DC Fast,79.83,37.32
+EV00191,Nissan,Dallas,AC,84.65,13.26
+EV00192,Nissan,Seattle,DC Fast,39.86,7.37
+EV00193,Kia,Boston,AC,36.62,5.59
+EV00194,Kia,Seattle,AC,70.36,7.7
+EV00195,Kia,Phoenix,AC,65.34,11.59
+EV00196,BMW,Seattle,AC,52.93,18.89
+EV00197,BMW,Dallas,AC,16.23,14.32
+EV00198,BMW,Phoenix,AC,53.92,29.97
+EV00199,Nissan,Seattle,DC Fast,23.85,4.61
+EV00200,Nissan,Boston,AC,87.22,20.4
+EV00201,Tesla,Boston,AC,56.11,27.62
+EV00202,Hyundai,Denver,AC,30.8,29.86
+EV00203,BMW,Austin,DC Fast,30.75,38.27
+EV00204,Nissan,Austin,AC,34.99,3.19
+EV00205,Nissan,Austin,DC Fast,65.86,14.17
+EV00206,Kia,Boston,AC,52.52,15.81
+EV00207,BMW,Austin,DC Fast,31.88,44.32
+EV00208,Nissan,Phoenix,AC,75.45,42.35
+EV00209,Tesla,Austin,AC,11.83,2.94
+EV00210,Tesla,Seattle,DC Fast,26.11,6.24
+EV00211,Kia,Denver,AC,82.73,39.39
+EV00212,Kia,Austin,AC,11.84,15.43
+EV00213,Kia,Seattle,DC Fast,29.59,9.74
+EV00214,Hyundai,Denver,DC Fast,17.59,16.07
+EV00215,Hyundai,Denver,DC Fast,58.95,30.9
+EV00216,BMW,Denver,AC,54.23,30.6
+EV00217,Kia,Seattle,DC Fast,26.07,13.71
+EV00218,Kia,Phoenix,AC,36.24,38.01
+EV00219,Hyundai,Phoenix,AC,63.6,5.69
+EV00220,Nissan,Austin,AC,9.05,11.69
+EV00221,Nissan,Dallas,DC Fast,16.36,11.37
+EV00222,BMW,Denver,DC Fast,68.84,15.75
+EV00223,Nissan,Phoenix,AC,75.82,6.99
+EV00224,Hyundai,Dallas,DC Fast,38.85,21.73
+EV00225,BMW,Denver,AC,70.4,10.49
+EV00226,Kia,Boston,AC,62.9,42.94
+EV00227,BMW,Phoenix,AC,19.78,39.74
+EV00228,Tesla,Dallas,AC,79.53,10.45
+EV00229,Tesla,Boston,DC Fast,36.16,7.53
+EV00230,BMW,Austin,DC Fast,42.52,8.9
+EV00231,BMW,Boston,DC Fast,12.25,14.09
+EV00232,Tesla,Austin,DC Fast,66.56,20.46
+EV00233,Kia,Dallas,DC Fast,22.13,14.23
+EV00234,BMW,Boston,DC Fast,16.73,4.62
+EV00235,Hyundai,Austin,AC,17.22,40.54
+EV00236,BMW,Seattle,AC,13.27,6.79
+EV00237,Hyundai,Denver,DC Fast,39.35,6.81
+EV00238,Kia,Boston,AC,21.68,11.15
+EV00239,Kia,Phoenix,DC Fast,66.71,6.51
+EV00240,BMW,Phoenix,DC Fast,67.13,38.73
+EV00241,Hyundai,Dallas,DC Fast,62.52,9.58
+EV00242,Kia,Boston,AC,84.98,30.81
+EV00243,Nissan,Seattle,AC,22.2,13.71
+EV00244,Tesla,Dallas,AC,55.52,43.71
+EV00245,BMW,Austin,DC Fast,77.86,22.58
+EV00246,Tesla,Austin,DC Fast,74.83,24.82
+EV00247,Hyundai,Dallas,AC,16.0,36.67
+EV00248,Kia,Boston,DC Fast,66.79,44.57
+EV00249,Kia,Phoenix,DC Fast,28.28,22.0
+EV00250,Kia,Seattle,DC Fast,79.31,35.42
+EV00251,BMW,Boston,AC,29.59,24.57
+EV00252,Tesla,Dallas,DC Fast,76.5,30.52
+EV00253,Hyundai,Seattle,DC Fast,10.47,27.05
+EV00254,Nissan,Seattle,AC,67.55,10.74
+EV00255,Nissan,Phoenix,AC,85.24,39.78
+EV00256,BMW,Boston,AC,29.22,31.36
+EV00257,Kia,Boston,DC Fast,83.62,14.24
+EV00258,Hyundai,Austin,DC Fast,74.73,7.73
+EV00259,Nissan,Denver,DC Fast,31.07,43.7
+EV00260,Nissan,Phoenix,AC,45.31,8.88
+EV00261,Kia,Denver,AC,32.29,14.75
+EV00262,Kia,Austin,DC Fast,11.28,14.53
+EV00263,BMW,Austin,AC,47.07,2.72
+EV00264,Kia,Phoenix,AC,11.99,8.35
+EV00265,Kia,Denver,AC,84.29,32.81
+EV00266,Hyundai,Phoenix,AC,42.56,41.53
+EV00267,Kia,Dallas,AC,45.85,17.57
+EV00268,Nissan,Boston,DC Fast,85.35,6.67
+EV00269,Kia,Seattle,DC Fast,21.86,21.02
+EV00270,Kia,Denver,AC,62.67,10.98
+EV00271,Hyundai,Boston,AC,32.08,6.14
+EV00272,BMW,Phoenix,DC Fast,51.67,18.48
+EV00273,Nissan,Austin,AC,50.13,32.0
+EV00274,BMW,Phoenix,DC Fast,45.47,20.68
+EV00275,Nissan,Boston,DC Fast,10.21,26.25
+EV00276,Nissan,Austin,AC,57.22,15.35
+EV00277,Hyundai,Denver,DC Fast,18.18,25.59
+EV00278,BMW,Seattle,AC,68.43,19.19
+EV00279,Nissan,Phoenix,AC,45.02,34.93
+EV00280,BMW,Boston,AC,14.77,13.98
+EV00281,Tesla,Seattle,AC,73.76,26.53
+EV00282,Kia,Austin,AC,67.24,31.16
+EV00283,Tesla,Phoenix,AC,49.3,26.39
+EV00284,Nissan,Dallas,AC,79.6,29.69
+EV00285,Hyundai,Seattle,DC Fast,65.53,42.3
+EV00286,Nissan,Denver,AC,17.18,2.5
+EV00287,BMW,Austin,AC,27.78,6.9
+EV00288,Tesla,Denver,DC Fast,39.26,41.86
+EV00289,Kia,Boston,DC Fast,86.62,37.36
+EV00290,BMW,Seattle,DC Fast,76.75,28.73
+EV00291,Nissan,Dallas,AC,22.78,37.29
+EV00292,Hyundai,Dallas,AC,46.09,14.83
+EV00293,Tesla,Denver,DC Fast,37.39,14.2
+EV00294,Nissan,Phoenix,AC,45.12,37.07
+EV00295,Hyundai,Austin,DC Fast,44.57,26.48
+EV00296,Tesla,Denver,DC Fast,10.73,30.14
+EV00297,BMW,Boston,AC,80.65,17.58
+EV00298,Hyundai,Boston,DC Fast,30.15,44.22
+EV00299,Kia,Denver,AC,35.91,32.51
+EV00300,Nissan,Denver,AC,21.96,8.93
+EV00301,BMW,Seattle,DC Fast,65.21,35.93
+EV00302,Kia,Phoenix,DC Fast,81.88,5.4
+EV00303,Nissan,Boston,DC Fast,56.47,10.17
+EV00304,BMW,Phoenix,DC Fast,18.35,16.27
+EV00305,BMW,Seattle,DC Fast,13.41,3.75
+EV00306,Hyundai,Dallas,AC,61.22,23.73
+EV00307,Nissan,Seattle,AC,86.51,36.86
+EV00308,Hyundai,Austin,AC,66.25,18.82
+EV00309,Nissan,Austin,AC,56.95,7.37
+EV00310,Tesla,Boston,DC Fast,56.52,38.23
+EV00311,Hyundai,Seattle,AC,63.9,18.55
+EV00312,BMW,Denver,AC,23.66,23.37
+EV00313,Kia,Dallas,AC,67.37,20.95
+EV00314,BMW,Dallas,AC,54.57,29.24
+EV00315,Tesla,Dallas,AC,72.8,40.46
+EV00316,Kia,Boston,AC,35.26,31.5
+EV00317,BMW,Boston,AC,74.59,26.74
+EV00318,Nissan,Denver,DC Fast,36.52,40.74
+EV00319,Hyundai,Austin,DC Fast,42.2,18.49
+EV00320,Tesla,Denver,AC,18.18,24.48
+EV00321,Tesla,Austin,DC Fast,26.45,28.06
+EV00322,Kia,Austin,AC,73.71,14.82
+EV00323,Kia,Boston,DC Fast,13.44,39.54
+EV00324,Kia,Austin,AC,76.26,42.1
+EV00325,BMW,Seattle,DC Fast,57.49,25.7
+EV00326,Tesla,Denver,DC Fast,82.95,44.36
+EV00327,Tesla,Austin,DC Fast,41.71,11.02
+EV00328,Tesla,Dallas,AC,51.77,33.69
+EV00329,Tesla,Dallas,DC Fast,13.83,42.79
+EV00330,BMW,Phoenix,AC,35.67,5.51
+EV00331,Nissan,Denver,AC,79.0,22.85
+EV00332,Hyundai,Seattle,AC,16.32,23.61
+EV00333,Hyundai,Phoenix,DC Fast,42.52,15.4
+EV00334,Hyundai,Austin,AC,10.11,35.73
+EV00335,Hyundai,Denver,DC Fast,62.56,33.86
+EV00336,BMW,Boston,AC,38.97,18.53
+EV00337,Hyundai,Boston,DC Fast,51.96,7.41
+EV00338,Tesla,Denver,DC Fast,36.14,17.08
+EV00339,Tesla,Dallas,AC,15.36,2.93
+EV00340,Nissan,Phoenix,AC,87.28,3.13
+EV00341,Hyundai,Austin,AC,12.53,21.14
+EV00342,Kia,Austin,DC Fast,35.97,30.35
+EV00343,Hyundai,Seattle,AC,56.49,22.84
+EV00344,Tesla,Phoenix,AC,14.11,42.38
+EV00345,Hyundai,Boston,DC Fast,79.81,39.0
+EV00346,Nissan,Phoenix,DC Fast,83.31,35.66
+EV00347,Kia,Phoenix,AC,50.15,13.87
+EV00348,BMW,Denver,AC,12.32,40.77
+EV00349,BMW,Boston,DC Fast,14.28,41.26
+EV00350,BMW,Dallas,DC Fast,67.35,11.46
+EV00351,Kia,Phoenix,AC,10.87,12.49
+EV00352,Nissan,Phoenix,DC Fast,84.24,3.4
+EV00353,Tesla,Seattle,DC Fast,55.06,15.27
+EV00354,Tesla,Austin,DC Fast,76.37,18.82
+EV00355,Tesla,Boston,DC Fast,43.52,12.04
+EV00356,Nissan,Dallas,DC Fast,50.6,30.57
+EV00357,Tesla,Denver,DC Fast,82.98,41.18
+EV00358,Kia,Seattle,AC,68.58,16.99
+EV00359,BMW,Boston,DC Fast,70.61,41.96
+EV00360,Tesla,Austin,DC Fast,84.2,42.13
+EV00361,Kia,Denver,DC Fast,41.91,33.07
+EV00362,BMW,Seattle,AC,84.82,22.36
+EV00363,Hyundai,Dallas,AC,30.46,31.51
+EV00364,Kia,Austin,AC,69.71,15.07
+EV00365,BMW,Boston,AC,57.24,17.87
+EV00366,Kia,Phoenix,AC,17.94,26.66
+EV00367,Kia,Seattle,AC,43.5,3.23
+EV00368,Tesla,Boston,AC,85.27,22.91
+EV00369,BMW,Dallas,DC Fast,12.69,42.4
+EV00370,Kia,Denver,DC Fast,84.26,21.22
+EV00371,Kia,Seattle,DC Fast,77.52,7.91
+EV00372,Hyundai,Dallas,AC,26.61,30.32
+EV00373,Hyundai,Phoenix,DC Fast,54.39,4.28
+EV00374,Hyundai,Austin,DC Fast,86.02,3.19
+EV00375,Kia,Denver,AC,56.05,17.36
+EV00376,Tesla,Denver,DC Fast,17.05,5.79
+EV00377,Hyundai,Seattle,DC Fast,74.33,31.44
+EV00378,Tesla,Phoenix,DC Fast,78.07,8.58
+EV00379,Kia,Denver,DC Fast,34.8,19.85
+EV00380,Kia,Boston,DC Fast,57.75,9.31
+EV00381,Tesla,Seattle,AC,80.95,3.59
+EV00382,BMW,Dallas,DC Fast,48.86,35.69
+EV00383,BMW,Denver,DC Fast,83.2,18.6
+EV00384,BMW,Austin,AC,38.49,44.91
+EV00385,Tesla,Austin,AC,53.23,44.91
+EV00386,BMW,Phoenix,DC Fast,51.12,7.65
+EV00387,BMW,Austin,DC Fast,60.74,24.61
+EV00388,Kia,Seattle,AC,74.88,14.96
+EV00389,Hyundai,Seattle,AC,71.92,44.04
+EV00390,Hyundai,Boston,DC Fast,67.86,7.41
+EV00391,Hyundai,Boston,DC Fast,36.95,17.46
+EV00392,BMW,Austin,DC Fast,60.27,28.22
+EV00393,Nissan,Boston,AC,53.55,37.64
+EV00394,Hyundai,Denver,AC,70.12,19.82
+EV00395,BMW,Phoenix,AC,56.44,36.32
+EV00396,Kia,Seattle,AC,14.52,20.39
+EV00397,Hyundai,Denver,DC Fast,58.61,35.34
+EV00398,Hyundai,Boston,AC,21.34,20.29
+EV00399,BMW,Phoenix,DC Fast,67.43,7.87
+EV00400,Tesla,Boston,AC,63.2,44.57
+EV00401,Hyundai,Denver,DC Fast,80.34,17.56
+EV00402,Nissan,Phoenix,AC,64.96,7.56
+EV00403,Kia,Denver,AC,87.53,4.42
+EV00404,Kia,Boston,DC Fast,58.47,33.98
+EV00405,Nissan,Seattle,DC Fast,64.01,33.67
+EV00406,BMW,Denver,AC,20.18,2.83
+EV00407,BMW,Seattle,DC Fast,38.35,21.14
+EV00408,BMW,Phoenix,DC Fast,83.58,6.62
+EV00409,Kia,Boston,DC Fast,11.86,24.5
+EV00410,BMW,Denver,DC Fast,30.82,18.82
+EV00411,Hyundai,Dallas,AC,73.12,33.72
+EV00412,Hyundai,Boston,DC Fast,54.01,28.66
+EV00413,Tesla,Seattle,DC Fast,21.25,14.73
+EV00414,Nissan,Boston,AC,78.83,14.76
+EV00415,Kia,Denver,AC,81.96,30.82
+EV00416,Hyundai,Austin,AC,52.17,24.12
+EV00417,Hyundai,Austin,AC,84.79,25.44
+EV00418,Hyundai,Austin,DC Fast,74.6,3.6
+EV00419,Hyundai,Seattle,DC Fast,66.57,24.64
+EV00420,Nissan,Seattle,AC,65.3,41.57
+EV00421,Tesla,Boston,DC Fast,47.46,6.19
+EV00422,Hyundai,Seattle,AC,85.48,36.65
+EV00423,Hyundai,Phoenix,AC,34.17,24.05
+EV00424,Kia,Boston,AC,64.54,15.88
+EV00425,Tesla,Boston,AC,82.59,36.25
+EV00426,Kia,Dallas,AC,83.93,29.16
+EV00427,Hyundai,Dallas,DC Fast,77.77,11.86
+EV00428,Hyundai,Seattle,DC Fast,20.11,37.09
+EV00429,Nissan,Seattle,AC,23.89,39.72
+EV00430,BMW,Phoenix,AC,8.26,5.36
+EV00431,BMW,Denver,AC,64.8,4.15
+EV00432,Kia,Denver,DC Fast,58.48,12.48
+EV00433,Kia,Boston,AC,78.23,38.23
+EV00434,Kia,Phoenix,DC Fast,47.22,29.28
+EV00435,BMW,Seattle,DC Fast,31.63,11.8
+EV00436,Kia,Boston,DC Fast,34.03,30.65
+EV00437,Tesla,Dallas,DC Fast,84.51,30.58
+EV00438,Kia,Phoenix,DC Fast,64.39,35.38
+EV00439,Nissan,Boston,DC Fast,62.98,3.73
+EV00440,Kia,Denver,AC,79.18,35.77
+EV00441,Tesla,Denver,DC Fast,28.93,16.0
+EV00442,Nissan,Boston,DC Fast,39.89,41.28
+EV00443,Kia,Boston,AC,35.19,37.29
+EV00444,Kia,Boston,DC Fast,25.7,39.71
+EV00445,BMW,Dallas,AC,83.83,28.57
+EV00446,Kia,Dallas,AC,84.02,3.4
+EV00447,Nissan,Austin,DC Fast,80.98,35.09
+EV00448,BMW,Austin,AC,49.49,17.89
+EV00449,Hyundai,Dallas,DC Fast,76.78,12.25
+EV00450,Hyundai,Seattle,DC Fast,41.07,26.0
+EV00451,Hyundai,Austin,AC,75.64,34.59
+EV00452,BMW,Austin,DC Fast,71.31,4.3
+EV00453,Kia,Seattle,AC,26.4,35.33
+EV00454,Hyundai,Austin,DC Fast,67.99,37.05
+EV00455,Nissan,Phoenix,DC Fast,18.5,33.97
+EV00456,Kia,Austin,AC,13.91,33.19
+EV00457,Nissan,Austin,AC,67.41,25.52
+EV00458,Hyundai,Austin,DC Fast,23.54,28.24
+EV00459,Kia,Seattle,DC Fast,48.99,3.5
+EV00460,Kia,Boston,AC,15.97,43.69
+EV00461,BMW,Boston,DC Fast,31.3,6.46
+EV00462,Nissan,Denver,DC Fast,46.67,41.08
+EV00463,BMW,Denver,AC,38.59,44.71
+EV00464,Nissan,Seattle,AC,44.18,27.06
+EV00465,Tesla,Boston,AC,43.77,22.76
+EV00466,Tesla,Phoenix,DC Fast,34.59,36.91
+EV00467,Tesla,Austin,AC,24.61,42.54
+EV00468,BMW,Dallas,AC,19.31,28.7
+EV00469,Nissan,Denver,AC,12.71,23.47
+EV00470,Nissan,Seattle,DC Fast,74.75,4.05
+EV00471,BMW,Denver,DC Fast,77.71,13.9
+EV00472,Hyundai,Denver,DC Fast,51.65,15.8
+EV00473,Hyundai,Seattle,DC Fast,64.71,24.36
+EV00474,Tesla,Austin,DC Fast,63.94,18.47
+EV00475,Tesla,Dallas,AC,21.3,21.1
+EV00476,Tesla,Austin,DC Fast,47.61,29.11
+EV00477,BMW,Boston,AC,67.92,25.75
+EV00478,Nissan,Austin,DC Fast,17.41,44.82
+EV00479,Kia,Denver,DC Fast,57.21,18.29
+EV00480,Hyundai,Dallas,DC Fast,49.86,11.19
+EV00481,BMW,Phoenix,DC Fast,49.55,13.18
+EV00482,Nissan,Dallas,DC Fast,82.17,33.11
+EV00483,Hyundai,Dallas,DC Fast,8.79,20.19
+EV00484,Hyundai,Boston,AC,87.46,2.74
+EV00485,Hyundai,Dallas,AC,51.02,16.57
+EV00486,Tesla,Denver,DC Fast,55.56,5.34
+EV00487,BMW,Dallas,DC Fast,58.31,41.93
+EV00488,Kia,Seattle,DC Fast,54.76,15.49
+EV00489,BMW,Boston,DC Fast,52.89,29.77
+EV00490,Hyundai,Austin,AC,16.24,11.7
+EV00491,Hyundai,Seattle,AC,18.14,24.7
+EV00492,Nissan,Seattle,DC Fast,85.33,33.83
+EV00493,BMW,Phoenix,DC Fast,24.74,2.61
+EV00494,Hyundai,Dallas,AC,82.36,28.63
+EV00495,Hyundai,Dallas,DC Fast,77.97,16.24
+EV00496,Tesla,Dallas,DC Fast,42.03,22.55
+EV00497,Kia,Denver,AC,27.26,19.21
+EV00498,Nissan,Phoenix,DC Fast,36.4,38.14
+EV00499,Kia,Denver,AC,78.66,38.29
+EV00500,Hyundai,Phoenix,DC Fast,64.91,38.19
+EV00501,BMW,Boston,DC Fast,63.61,13.15
+EV00502,Tesla,Denver,DC Fast,60.17,10.07
+EV00503,Kia,Boston,DC Fast,66.28,11.59
+EV00504,BMW,Dallas,DC Fast,37.94,42.16
+EV00505,Tesla,Dallas,DC Fast,36.88,10.78
+EV00506,BMW,Seattle,DC Fast,15.53,18.18
+EV00507,Kia,Denver,AC,56.54,3.92
+EV00508,Kia,Phoenix,DC Fast,39.86,44.82
+EV00509,Kia,Seattle,AC,85.69,37.49
+EV00510,Nissan,Denver,DC Fast,47.22,22.62
+EV00511,BMW,Austin,AC,37.56,28.55
+EV00512,Hyundai,Phoenix,AC,77.67,8.1
+EV00513,Nissan,Austin,AC,43.47,32.7
+EV00514,Kia,Austin,DC Fast,86.67,10.75
+EV00515,BMW,Phoenix,AC,34.61,31.06
+EV00516,Kia,Phoenix,AC,80.46,27.44
+EV00517,Kia,Denver,AC,83.24,19.63
+EV00518,Tesla,Austin,AC,74.0,23.81
+EV00519,Kia,Austin,AC,43.47,14.21
+EV00520,Hyundai,Phoenix,DC Fast,21.84,34.24
+EV00521,Tesla,Seattle,DC Fast,52.84,7.5
+EV00522,Nissan,Denver,AC,53.3,22.18
+EV00523,Tesla,Austin,AC,66.36,10.39
+EV00524,BMW,Phoenix,AC,69.34,36.02
+EV00525,Hyundai,Phoenix,DC Fast,44.83,39.78
+EV00526,Hyundai,Seattle,AC,67.79,33.87
+EV00527,Kia,Austin,DC Fast,64.47,10.07
+EV00528,Hyundai,Denver,DC Fast,41.12,38.0
+EV00529,Kia,Dallas,AC,86.34,13.52
+EV00530,Nissan,Seattle,AC,47.19,27.09
+EV00531,Kia,Phoenix,DC Fast,74.36,31.7
+EV00532,Hyundai,Austin,DC Fast,20.46,26.67
+EV00533,Nissan,Seattle,DC Fast,24.6,32.24
+EV00534,BMW,Denver,DC Fast,15.26,35.37
+EV00535,Kia,Dallas,DC Fast,28.87,41.68
+EV00536,BMW,Phoenix,AC,46.02,22.36
+EV00537,Kia,Seattle,DC Fast,60.66,40.8
+EV00538,Kia,Phoenix,AC,58.36,39.45
+EV00539,Tesla,Dallas,DC Fast,46.04,16.81
+EV00540,Tesla,Dallas,DC Fast,32.5,22.34
+EV00541,Hyundai,Austin,DC Fast,72.74,21.9
+EV00542,BMW,Phoenix,DC Fast,66.48,22.63
+EV00543,Hyundai,Seattle,DC Fast,56.08,23.01
+EV00544,Nissan,Seattle,AC,85.66,39.79
+EV00545,BMW,Austin,DC Fast,42.07,13.95
+EV00546,BMW,Boston,AC,21.12,9.57
+EV00547,Kia,Denver,AC,84.12,26.64
+EV00548,Hyundai,Dallas,DC Fast,71.09,4.79
+EV00549,Tesla,Seattle,AC,72.12,22.0
+EV00550,Hyundai,Boston,AC,60.69,11.02
+EV00551,Hyundai,Seattle,DC Fast,14.43,12.54
+EV00552,Hyundai,Boston,AC,65.93,9.05
+EV00553,BMW,Seattle,AC,46.19,17.15
+EV00554,Nissan,Denver,DC Fast,63.9,41.3
+EV00555,Nissan,Boston,AC,69.04,6.57
+EV00556,Hyundai,Seattle,AC,39.99,16.4
+EV00557,Kia,Phoenix,DC Fast,55.76,25.2
+EV00558,Kia,Boston,AC,25.74,28.36
+EV00559,Hyundai,Seattle,DC Fast,35.19,37.49
+EV00560,BMW,Denver,DC Fast,81.17,29.94
+EV00561,Hyundai,Boston,AC,11.54,15.33
+EV00562,Tesla,Seattle,DC Fast,60.32,20.59
+EV00563,Kia,Seattle,DC Fast,62.02,22.93
+EV00564,Kia,Boston,AC,21.08,31.5
+EV00565,Tesla,Boston,AC,35.7,33.64
+EV00566,Nissan,Austin,AC,33.52,26.92
+EV00567,Nissan,Phoenix,DC Fast,8.93,30.29
+EV00568,Nissan,Boston,AC,32.24,13.49
+EV00569,Tesla,Denver,DC Fast,48.16,35.69
+EV00570,Kia,Denver,DC Fast,16.93,10.1
+EV00571,Nissan,Denver,DC Fast,77.63,5.9
+EV00572,Tesla,Seattle,DC Fast,23.81,37.05
+EV00573,Nissan,Boston,AC,45.18,4.19
+EV00574,Nissan,Boston,DC Fast,12.01,27.97
+EV00575,Kia,Seattle,DC Fast,35.0,15.09
+EV00576,Tesla,Denver,DC Fast,22.3,17.67
+EV00577,Tesla,Boston,DC Fast,31.81,4.01
+EV00578,Tesla,Seattle,AC,50.5,19.34
+EV00579,Hyundai,Austin,AC,18.08,8.65
+EV00580,Nissan,Boston,DC Fast,35.63,21.97
+EV00581,BMW,Dallas,DC Fast,11.25,16.38
+EV00582,Tesla,Dallas,AC,38.55,44.16
+EV00583,Tesla,Seattle,DC Fast,41.8,3.45
+EV00584,Kia,Phoenix,AC,74.95,20.92
+EV00585,Tesla,Dallas,DC Fast,87.59,28.66
+EV00586,BMW,Dallas,AC,37.94,22.6
+EV00587,Nissan,Seattle,AC,30.15,31.04
+EV00588,BMW,Boston,AC,62.26,14.09
+EV00589,Nissan,Dallas,AC,70.56,30.43
+EV00590,Kia,Seattle,DC Fast,55.93,43.98
+EV00591,Kia,Austin,AC,25.99,32.63
+EV00592,Hyundai,Austin,DC Fast,66.25,28.4
+EV00593,Nissan,Denver,DC Fast,58.78,16.47
+EV00594,Nissan,Boston,AC,35.44,16.08
+EV00595,Nissan,Dallas,DC Fast,76.35,23.71
+EV00596,BMW,Phoenix,AC,61.84,13.37
+EV00597,Tesla,Phoenix,AC,58.51,26.36
+EV00598,Kia,Austin,AC,67.84,25.01
+EV00599,Kia,Seattle,DC Fast,44.12,22.36
+EV00600,Hyundai,Denver,AC,57.94,26.51
+EV00601,Nissan,Austin,DC Fast,52.52,23.36
+EV00602,Hyundai,Boston,AC,38.27,42.82
+EV00603,Tesla,Austin,DC Fast,25.46,44.67
+EV00604,BMW,Seattle,AC,77.19,35.09
+EV00605,Nissan,Denver,DC Fast,36.16,11.75
+EV00606,BMW,Seattle,DC Fast,69.64,29.29
+EV00607,Kia,Denver,DC Fast,26.01,19.67
+EV00608,Nissan,Seattle,DC Fast,20.56,39.62
+EV00609,Nissan,Seattle,AC,50.61,16.7
+EV00610,Nissan,Phoenix,AC,62.67,6.68
+EV00611,BMW,Phoenix,DC Fast,85.94,19.94
+EV00612,Tesla,Denver,AC,19.09,28.85
+EV00613,Tesla,Denver,DC Fast,83.64,16.31
+EV00614,Hyundai,Dallas,DC Fast,62.75,42.95
+EV00615,Tesla,Phoenix,DC Fast,52.16,39.2
+EV00616,Hyundai,Boston,DC Fast,65.84,12.67
+EV00617,Nissan,Phoenix,AC,33.82,14.95
+EV00618,Tesla,Dallas,DC Fast,44.74,31.56
+EV00619,Nissan,Dallas,AC,85.82,23.76
+EV00620,Tesla,Denver,DC Fast,77.77,41.13
+EV00621,Hyundai,Boston,AC,8.55,3.87
+EV00622,Nissan,Denver,DC Fast,76.97,5.49
+EV00623,Nissan,Seattle,AC,65.26,28.3
+EV00624,BMW,Phoenix,AC,43.08,37.68
+EV00625,Tesla,Seattle,DC Fast,74.26,33.32
+EV00626,Tesla,Seattle,DC Fast,65.33,24.24
+EV00627,Nissan,Boston,AC,16.29,38.5
+EV00628,BMW,Austin,AC,37.32,30.4
+EV00629,Hyundai,Dallas,DC Fast,24.81,6.63
+EV00630,Tesla,Boston,DC Fast,68.2,34.67
+EV00631,Kia,Seattle,DC Fast,34.45,21.64
+EV00632,Kia,Denver,DC Fast,55.55,34.86
+EV00633,Hyundai,Denver,DC Fast,10.08,39.91
+EV00634,BMW,Seattle,DC Fast,32.53,32.92
+EV00635,BMW,Phoenix,DC Fast,46.02,21.19
+EV00636,Kia,Dallas,AC,19.72,14.92
+EV00637,Nissan,Seattle,AC,10.24,11.5
+EV00638,Kia,Dallas,AC,28.75,33.15
+EV00639,BMW,Boston,DC Fast,57.48,9.74
+EV00640,Kia,Phoenix,AC,54.97,23.8
+EV00641,BMW,Seattle,DC Fast,77.23,23.12
+EV00642,Hyundai,Denver,DC Fast,22.03,40.63
+EV00643,Tesla,Phoenix,AC,35.39,15.65
+EV00644,Hyundai,Dallas,DC Fast,56.69,33.47
+EV00645,Tesla,Phoenix,AC,36.52,22.02
+EV00646,Tesla,Phoenix,AC,67.31,17.95
+EV00647,Tesla,Boston,AC,84.16,24.07
+EV00648,Kia,Denver,AC,85.63,4.88
+EV00649,BMW,Denver,AC,27.58,36.38
+EV00650,Hyundai,Phoenix,AC,26.27,32.99
+EV00651,Hyundai,Austin,DC Fast,52.16,6.38
+EV00652,Hyundai,Phoenix,AC,80.49,8.13
+EV00653,Kia,Austin,AC,26.21,27.39
+EV00654,BMW,Boston,DC Fast,15.86,39.97
+EV00655,Tesla,Seattle,AC,23.71,7.45
+EV00656,Tesla,Boston,AC,15.99,27.55
+EV00657,BMW,Boston,DC Fast,53.55,27.22
+EV00658,Tesla,Phoenix,DC Fast,70.19,10.78
+EV00659,BMW,Boston,AC,28.14,19.8
+EV00660,Kia,Boston,AC,34.29,23.04
+EV00661,Kia,Phoenix,DC Fast,29.14,25.12
+EV00662,Kia,Seattle,DC Fast,58.07,7.24
+EV00663,Hyundai,Boston,AC,33.54,43.91
+EV00664,Nissan,Boston,AC,22.3,34.82
+EV00665,Kia,Austin,DC Fast,35.39,31.7
+EV00666,Hyundai,Dallas,AC,69.03,11.56
+EV00667,BMW,Seattle,DC Fast,69.31,22.55
+EV00668,Kia,Denver,AC,53.68,9.07
+EV00669,Hyundai,Dallas,DC Fast,70.86,38.73
+EV00670,BMW,Phoenix,AC,34.05,24.45
+EV00671,Nissan,Phoenix,DC Fast,70.38,13.95
+EV00672,Kia,Boston,DC Fast,37.66,15.51
+EV00673,Kia,Phoenix,DC Fast,43.98,20.58
+EV00674,Nissan,Boston,AC,68.98,19.67
+EV00675,Nissan,Seattle,AC,86.0,35.1
+EV00676,Tesla,Phoenix,AC,24.69,32.96
+EV00677,Kia,Seattle,AC,33.75,36.11
+EV00678,Kia,Denver,AC,71.8,28.75
+EV00679,Nissan,Seattle,AC,13.95,9.32
+EV00680,Nissan,Phoenix,DC Fast,84.16,42.74
+EV00681,Nissan,Phoenix,DC Fast,27.99,44.44
+EV00682,BMW,Boston,AC,16.12,29.68
+EV00683,Kia,Denver,DC Fast,43.05,14.58
+EV00684,Nissan,Dallas,AC,33.96,35.45
+EV00685,Nissan,Dallas,AC,55.18,26.9
+EV00686,BMW,Austin,DC Fast,27.62,26.84
+EV00687,Kia,Denver,DC Fast,63.17,8.47
+EV00688,Tesla,Phoenix,DC Fast,84.58,17.85
+EV00689,Nissan,Phoenix,AC,22.73,22.4
+EV00690,Nissan,Seattle,DC Fast,23.92,43.79
+EV00691,Kia,Seattle,AC,19.22,29.8
+EV00692,Nissan,Boston,DC Fast,71.85,37.85
+EV00693,Tesla,Denver,DC Fast,9.3,21.08
+EV00694,Tesla,Denver,DC Fast,71.21,23.41
+EV00695,BMW,Seattle,AC,66.75,26.53
+EV00696,BMW,Austin,AC,71.89,38.47
+EV00697,Tesla,Denver,DC Fast,56.8,44.7
+EV00698,Tesla,Phoenix,DC Fast,73.42,22.29
+EV00699,Hyundai,Phoenix,DC Fast,13.84,30.03
+EV00700,Kia,Boston,DC Fast,79.15,19.56
+EV00701,Kia,Austin,DC Fast,9.51,12.07
+EV00702,Nissan,Dallas,DC Fast,76.45,27.34
+EV00703,Kia,Denver,DC Fast,60.29,11.01
+EV00704,BMW,Seattle,AC,23.11,8.8
+EV00705,Kia,Dallas,AC,10.1,28.08
+EV00706,Tesla,Dallas,DC Fast,84.37,16.42
+EV00707,Kia,Dallas,AC,24.14,9.44
+EV00708,Kia,Dallas,AC,69.79,3.66
+EV00709,Nissan,Austin,DC Fast,10.03,39.37
+EV00710,Hyundai,Boston,AC,43.74,19.47
+EV00711,Hyundai,Boston,AC,15.43,9.94
+EV00712,BMW,Phoenix,AC,21.03,11.41
+EV00713,Nissan,Phoenix,DC Fast,67.97,15.97
+EV00714,Hyundai,Dallas,AC,71.98,17.79
+EV00715,Kia,Denver,AC,83.59,3.19
+EV00716,Nissan,Boston,DC Fast,84.93,6.75
+EV00717,Kia,Seattle,AC,42.73,38.53
+EV00718,Kia,Dallas,AC,60.03,36.93
+EV00719,Nissan,Austin,DC Fast,66.37,40.64
+EV00720,Tesla,Dallas,AC,22.19,2.89
+EV00721,BMW,Dallas,AC,63.61,34.9
+EV00722,Tesla,Denver,AC,77.31,30.59
+EV00723,Kia,Denver,DC Fast,73.86,20.32
+EV00724,Hyundai,Denver,AC,67.36,36.94
+EV00725,Hyundai,Seattle,AC,70.92,3.77
+EV00726,Hyundai,Seattle,DC Fast,58.02,41.13
+EV00727,Kia,Denver,DC Fast,10.28,3.6
+EV00728,Tesla,Boston,AC,66.8,8.63
+EV00729,Nissan,Austin,DC Fast,69.0,33.21
+EV00730,Hyundai,Dallas,AC,9.2,40.63
+EV00731,Tesla,Boston,AC,16.99,22.72
+EV00732,Nissan,Denver,DC Fast,18.75,28.14
+EV00733,Tesla,Seattle,DC Fast,45.56,40.87
+EV00734,Hyundai,Seattle,DC Fast,84.55,30.91
+EV00735,Tesla,Boston,DC Fast,67.9,38.71
+EV00736,Hyundai,Dallas,AC,49.18,36.73
+EV00737,Hyundai,Dallas,AC,67.45,32.98
+EV00738,Kia,Denver,AC,27.98,13.15
+EV00739,Kia,Seattle,DC Fast,61.47,24.6
+EV00740,BMW,Seattle,AC,34.24,18.43
+EV00741,Hyundai,Denver,AC,67.83,36.49
+EV00742,Tesla,Dallas,AC,9.15,29.47
+EV00743,Hyundai,Dallas,DC Fast,33.8,26.81
+EV00744,Nissan,Seattle,AC,58.3,37.22
+EV00745,BMW,Boston,DC Fast,87.42,21.76
+EV00746,Kia,Denver,DC Fast,17.43,14.37
+EV00747,BMW,Seattle,DC Fast,87.73,10.42
+EV00748,Kia,Boston,DC Fast,61.06,30.89
+EV00749,Kia,Denver,DC Fast,13.05,18.03
+EV00750,Tesla,Denver,AC,15.57,43.94
+EV00751,Tesla,Austin,DC Fast,18.1,17.27
+EV00752,Nissan,Boston,AC,85.3,43.8
+EV00753,Hyundai,Boston,AC,19.34,31.42
+EV00754,Tesla,Dallas,DC Fast,50.05,35.65
+EV00755,BMW,Denver,AC,72.02,17.91
+EV00756,Hyundai,Phoenix,AC,37.96,6.76
+EV00757,Hyundai,Phoenix,AC,75.46,34.42
+EV00758,Hyundai,Denver,DC Fast,76.66,14.33
+EV00759,Nissan,Seattle,DC Fast,80.08,43.81
+EV00760,Nissan,Boston,DC Fast,18.89,42.37
+EV00761,Tesla,Austin,DC Fast,64.67,30.9
+EV00762,Hyundai,Phoenix,AC,12.74,19.94
+EV00763,Hyundai,Boston,AC,69.17,36.8
+EV00764,Hyundai,Boston,AC,59.69,19.12
+EV00765,Hyundai,Dallas,DC Fast,13.64,43.44
+EV00766,Kia,Dallas,DC Fast,17.88,33.94
+EV00767,Hyundai,Dallas,DC Fast,19.39,14.21
+EV00768,Kia,Austin,AC,49.65,24.78
+EV00769,BMW,Boston,AC,60.83,15.2
+EV00770,Tesla,Denver,DC Fast,20.29,39.91
+EV00771,Kia,Seattle,AC,38.52,40.37
+EV00772,Tesla,Phoenix,DC Fast,42.07,9.66
+EV00773,Nissan,Seattle,AC,49.83,6.26
+EV00774,BMW,Denver,DC Fast,27.3,38.62
+EV00775,Nissan,Phoenix,DC Fast,41.73,29.62
+EV00776,Kia,Phoenix,DC Fast,80.38,29.71
+EV00777,Kia,Boston,DC Fast,86.65,6.03
+EV00778,Tesla,Phoenix,DC Fast,27.42,23.54
+EV00779,BMW,Boston,DC Fast,16.32,35.69
+EV00780,Nissan,Denver,DC Fast,56.53,39.49
+EV00781,Nissan,Austin,AC,55.23,36.23
+EV00782,Tesla,Denver,AC,17.4,34.97
+EV00783,Kia,Denver,DC Fast,73.22,33.03
+EV00784,Tesla,Seattle,DC Fast,76.18,26.87
+EV00785,BMW,Austin,DC Fast,73.05,29.2
+EV00786,Nissan,Phoenix,AC,25.28,10.18
+EV00787,Kia,Austin,DC Fast,81.65,36.58
+EV00788,Nissan,Seattle,DC Fast,73.47,17.12
+EV00789,Hyundai,Seattle,DC Fast,70.7,16.29
+EV00790,Kia,Dallas,AC,52.68,39.2
+EV00791,Kia,Phoenix,DC Fast,68.27,35.69
+EV00792,Hyundai,Boston,AC,34.7,28.7
+EV00793,Hyundai,Seattle,DC Fast,16.1,33.18
+EV00794,Nissan,Seattle,DC Fast,59.16,34.65
+EV00795,Hyundai,Seattle,DC Fast,36.05,36.75
+EV00796,Kia,Dallas,AC,33.82,7.24
+EV00797,BMW,Seattle,DC Fast,68.54,25.38
+EV00798,Nissan,Denver,AC,23.89,6.35
+EV00799,BMW,Phoenix,DC Fast,76.18,8.7
+EV00800,Kia,Denver,DC Fast,39.74,41.65

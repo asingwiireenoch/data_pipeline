@@ -1,0 +1,11 @@
+# Railway: New Project → Deploy from repo, set root directory to `backend` (or use monorepo).
+# Configure variables in the dashboard (SECRET_KEY, S3_*, GCP_*, DATABASE_URL, SPARK_BACKEND, etc.).
+
+[build]
+builder = "dockerfile"
+dockerfilePath = "Dockerfile"
+
+[deploy]
+healthcheckPath = "/api/health/system"
+healthcheckTimeout = 100
+restartPolicyType = "on_failure"

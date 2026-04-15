@@ -1,0 +1,70 @@
+# Copy backend/.env.example → backend/.env before `docker compose up`.
+services:
+  minio:
+    image: minio/minio:latest
+    command: server /data --console-address ":9001"
+    ports:
+      - "9000:9000"
+      - "9001:9001"
+    environment:
+      MINIO_ROOT_USER: minioadmin
+      MINIO_ROOT_PASSWORD: minioadmin
+    volumes:
+      - minio_data:/data
+
+  minio-init:
+    image: minio/mc:latest
+    depends_on:
+      - minio
+    entrypoint: >
+      /bin/sh -c "
+      until /usr/bin/mc alias set local http://minio:9000 minioadmin minioadmin; do sleep 1; done;
+      /usr/bin/mc mb --ignore-existing local/raw-data;
+      /usr/bin/mc anonymous set none local/raw-data;
+      exit 0;
+      "
+
+  backend:
+    build:
+      context: ./backend
+      dockerfile: Dockerfile
+    ports:
+      - "8000:8000"
+    env_file:
+      - ./backend/.env
+    environment:
+      PORT: "8000"
+      CORS_ORIGINS: "http://localhost:5173,http://localhost:8080,http://127.0.0.1:8080,http://localhost:8123,http://127.0.0.1:8123"
+      AWS_ACCESS_KEY_ID: "minioadmin"
+      AWS_SECRET_ACCESS_KEY: "minioadmin"
+      AWS_REGION: "us-east-1"
+      S3_ENDPOINT_URL: "http://minio:9000"
+      S3_FORCE_PATH_STYLE: "true"
+      S3_BUCKET_NAME: "raw-data"
+      GOOGLE_APPLICATION_CREDENTIALS: "/app/secrets/gcp-sa.json"
+      GCP_PROJECT_ID: "radiant-rig-493414-m8"
+      RESULTS_BACKEND: "bigquery"
+    volumes:
+      - pipeline_db:/app/data
+      - ./radiant-rig-493414-m8-cbab06ce4146.json:/app/secrets/gcp-sa.json:ro
+    depends_on:
+      - minio
+      - minio-init
+    command: >
+      sh -c "export DATABASE_URL=sqlite+aiosqlite:////app/data/pipeline.db &&
+      uvicorn main:app --host 0.0.0.0 --port 8000"
+
+  frontend:
+    build:
+      context: ./frontend
+      dockerfile: Dockerfile
+      args:
+        VITE_API_URL: ""
+    ports:
+      - "8123:80"
+    depends_on:
+      - backend
+
+volumes:
+  pipeline_db:
+  minio_data:

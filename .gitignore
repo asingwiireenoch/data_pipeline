@@ -1,0 +1,46 @@
+# Virtual environments
+.venv/
+venv/
+backend/.venv/
+ENV/
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+.pytest_cache/
+*.egg-info/
+.eggs/
+dist/
+build/
+
+# Node
+frontend/node_modules/
+frontend/dist/
+
+# Secrets and local config (never commit)
+.env
+.env.local
+.env.*.local
+backend/.env
+frontend/.env
+*.pem
+*credentials*.json
+radiant-*.json
+
+# Local data / caches
+backend/.dist/
+backend/pipeline.db
+backend/**/*.db
+.DS_Store
+Thumbs.db
+
+# IDE / OS
+.idea/
+.vscode/
+*.swp
+*~
+
+# Logs
+*.log
+npm-debug.log*
